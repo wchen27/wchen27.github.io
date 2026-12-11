@@ -1,0 +1,1 @@
+const e="wc-nav-intent";function s(t){try{sessionStorage.setItem(e,t)}catch{}}function n(){try{return sessionStorage.getItem(e)}catch{return null}}function r(){const t=n();try{sessionStorage.removeItem(e)}catch{}return t}export{n as p,s,r as t};
